@@ -74,7 +74,7 @@ def match_full(short, fulls):
 
 # ---------- 募集人数PDF ----------
 def bosyu():
-    url = find_link(SRC["bosyu"], r"ninka_shokibo\.pdf$")
+    url = find_link(SRC["bosyu"], r"ninka(_shokibo)?\.pdf$")
     txt = pdf_text(url)
     asof = re.search(r"(\d{4})/(\d{1,2})/(\d{1,2})現在", txt)
     month = re.search(r"令和(\d+)年(\d+)月入所募集分", txt)
@@ -114,7 +114,7 @@ def bosyu():
 
 
 def kodomoen_pdf():
-    url = find_link(SRC["bosyu"], r"kodomoen\.pdf$")
+    url = find_link(SRC["bosyu"], r"kodomo(en)?\.pdf$")
     txt = pdf_text(url)
     res = []
     hours = {}
