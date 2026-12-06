@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-11-30",
+ "collectedAt": "2026-12-07",
  "sources": [
   {
    "url": "https://maps.gsi.go.jp/development/ichiran.html",
@@ -154,8 +154,8 @@
    "fields": 10
   },
   {
-   "url": "https://www.city.niiza.lg.jp/uploaded/attachment/74663.pdf",
-   "fields": 61
+   "url": "https://www.city.niiza.lg.jp/uploaded/attachment/75033.pdf",
+   "fields": 57
   },
   {
    "url": "https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/gakkou_houkago/houkago/kodomokyoushitu.html",
@@ -370,7 +370,7 @@
    "fields": 1
   },
   {
-   "url": "https://www.kousya.jp/cms/wp-content/uploads/2026/11/kaisai-202611.pdf",
+   "url": "https://www.kousya.jp/cms/wp-content/uploads/2026/12/kaisai-202612.pdf",
    "fields": 259
   }
  ]
